@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "MomoTrust";
+  src: url("/fonts/MomoTrustDisplay-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@theme {
+  --color-primary: #000;
+  --color-secondary: #52B788;
+  --color-accent: #F4A261;
+}
